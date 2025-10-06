@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  width: 600px;
+}
+.container .header {
+  background-color: #f6951f;
+  padding: 15px 40px 30px;
+  color: white;
+  text-align: center;
+}
+.container.header h2 {
+  margin: 10px;
+}
+input {
+  width: 75%;
+  float: left;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.addBtn {
+  width: 25%;
+  float: left;
+  border: none;
+  padding: 10px;
+  background: #d9d9d9;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.addBtn:hover {
+  background-color: #bbb;
+}
+.container .header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.container.tasklist {
+  max-height: 300px;
+  overflow-y: auto;
+}
+ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 12px 8px 12px 40px;
+  background-color: #eee;
+  font-size: 20px;
+  transition: 0.3s;
+  user-select: none;
+}
+.tasklist li:hover {
+  background-color: rgb(204, 204, 204);
+}
+ul {
+  list-style-type: none;
+}
+.closeBtn {
+    display: none;
+  position: absolute;
+  right: 15px;
+}
+ul li:hover .closeBtn {
+  display: inline-block;
+}
+ul li .closeBtn i:hover {
+  color: #ec1d1d;
+}
+.tasklist li.done{
+    background-color: #888;
+    color: #fff;
+    text-decoration: line-through;
+}
+.tasklist li.done::before{
+  content: ' ';
+  width: 10px;
+  height: 20px;
+  position: absolute;
+  left: 15px;
+  /* background: black; */
+  border-color: #fff;
+  border-width: 0 2px 2px 0 ;
+  border-style: solid;
+  transform: rotate(45deg);
+  
+
+}
